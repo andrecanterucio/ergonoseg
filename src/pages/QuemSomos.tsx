@@ -35,7 +35,7 @@ export default function QuemSomos() {
       <main style={{ paddingTop: '72px', background: '#ffffff', minHeight: '100vh' }}>
         {/* Hero da página */}
         <section style={{ background: 'linear-gradient(135deg, #0d3d22 0%, #1a5c38 100%)', padding: '80px 24px 64px', color: 'white' }}>
-          <div style={{ maxWidth: '800px', margin: '0 auto' }}>
+          <div style={{ maxWidth: '900px', margin: '0 auto' }}>
             <Link to="/" style={{ ...linkStyle, color: 'rgba(255,255,255,0.7)', marginBottom: '24px', display: 'inline-flex' }}>
               <ArrowLeft size={16} /> Voltar ao início
             </Link>
@@ -50,7 +50,7 @@ export default function QuemSomos() {
 
         {/* Destaques */}
         <section style={{ background: '#f2f7f4', padding: '48px 24px', borderBottom: '1px solid rgba(0,0,0,0.07)' }}>
-          <div style={{ maxWidth: '1000px', margin: '0 auto', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '24px' }}>
+          <div style={{ maxWidth: '1100px', margin: '0 auto', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '24px' }}>
             {highlights.map(({ icon: Icon, label, desc }) => (
               <div key={label} style={{ background: 'white', borderRadius: '16px', padding: '28px 24px', border: '1px solid #e5e7eb', textAlign: 'center' }}>
                 <div style={{ width: '48px', height: '48px', background: 'rgba(26,92,56,0.1)', borderRadius: '12px', display: 'flex', alignItems: 'center', justifyContent: 'center', margin: '0 auto 12px' }}>
@@ -65,7 +65,7 @@ export default function QuemSomos() {
 
         {/* Conteúdo principal */}
         <section style={{ padding: '64px 24px' }}>
-          <div style={{ maxWidth: '800px', margin: '0 auto', color: '#374151', lineHeight: 1.85, fontSize: '1.05rem' }}>
+          <div style={{ maxWidth: '900px', margin: '0 auto', color: '#374151', lineHeight: 1.85, fontSize: '1.05rem' }}>
             <p style={{ marginBottom: '24px' }}>
               A ERGONOSEG é uma empresa especializada em assessoria empresarial nas áreas de Segurança do Trabalho, Ergonomia e Projetos de Prevenção e Combate a Incêndio, com mais de 15 anos de atuação no mercado. Nosso compromisso é oferecer soluções técnicas de alta qualidade, aliadas a um atendimento eficiente e personalizado, contribuindo diretamente para a segurança, a conformidade legal e o desempenho das organizações atendidas.
             </p>

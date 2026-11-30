@@ -140,7 +140,7 @@ export default function Services() {
       {/* Background dots */}
       <div className="bg-dots" style={{ position: 'absolute', inset: 0, opacity: 0.4, pointerEvents: 'none' }} />
 
-      <div style={{ maxWidth: '1200px', margin: '0 auto', position: 'relative', zIndex: 1 }}>
+      <div style={{ maxWidth: '1360px', margin: '0 auto', position: 'relative', zIndex: 1 }}>
         {/* Header */}
         <div style={{ textAlign: 'center', marginBottom: '64px' }} className="reveal">
           <div className="section-label" style={{ justifyContent: 'center' }}>Nossos Serviços</div>

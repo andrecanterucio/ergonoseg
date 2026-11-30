@@ -24,7 +24,7 @@ export default function SocialProof() {
         overflow: 'hidden',
       }}
     >
-      <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '0 24px', marginBottom: '28px', textAlign: 'center' }}>
+      <div style={{ maxWidth: '1360px', margin: '0 auto', padding: '0 24px', marginBottom: '28px', textAlign: 'center' }}>
         <p style={{ color: 'rgba(17,24,39,0.4)', fontSize: '0.78rem', fontWeight: 700, letterSpacing: '0.13em', textTransform: 'uppercase' }}>
           Confiado por empresas de todo o Brasil
         </p>

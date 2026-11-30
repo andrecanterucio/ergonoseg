@@ -43,7 +43,7 @@ export default function Testimonials() {
       ref={sectionRef}
       style={{ background: '#ffffff', padding: '100px 24px' }}
     >
-      <div style={{ maxWidth: '1200px', margin: '0 auto' }}>
+      <div style={{ maxWidth: '1360px', margin: '0 auto' }}>
         <div style={{ textAlign: 'center', marginBottom: '64px' }} className="reveal">
           <div className="section-label" style={{ justifyContent: 'center' }}>Depoimentos</div>
           <h2 className="section-title">

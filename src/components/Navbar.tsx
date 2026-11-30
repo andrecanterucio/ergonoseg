@@ -72,7 +72,7 @@ export default function Navbar() {
         boxShadow: scrolled ? '0 1px 0 rgba(0,0,0,0.07)' : 'none',
       }}
     >
-      <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '0 24px' }}>
+      <div style={{ maxWidth: '1360px', margin: '0 auto', padding: '0 24px' }}>
         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', height: '72px' }}>
           {/* Logo */}
           <a href="#" style={{ display: 'flex', alignItems: 'center', gap: '10px', textDecoration: 'none' }}>
@@ -88,7 +88,7 @@ export default function Navbar() {
               fontFamily: 'Outfit, sans-serif',
               fontWeight: 800,
               fontSize: '1.3rem',
-              color: scrolled ? '#111827' : 'white',
+              color: (!isHome || scrolled) ? '#111827' : 'white',
               letterSpacing: '-0.02em',
               transition: 'color 0.3s ease',
             }}>
@@ -211,7 +211,7 @@ export default function Navbar() {
           <button
             id="mobile-menu-button"
             onClick={() => setIsOpen(!isOpen)}
-            style={{ background: 'none', border: 'none', color: scrolled ? '#111827' : 'white', cursor: 'pointer', display: 'none' }}
+            style={{ background: 'none', border: 'none', color: (!isHome || scrolled) ? '#111827' : 'white', cursor: 'pointer', display: 'none' }}
             className="mobile-menu-btn"
           >
             {isOpen ? <X size={26} /> : <Menu size={26} />}

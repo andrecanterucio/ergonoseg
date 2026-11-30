@@ -53,7 +53,7 @@ function FooterLink({ href, children, external }: { href: string; children: Reac
 export default function Footer() {
   return (
     <footer style={{ background: '#f8f9fa', borderTop: '1px solid rgba(0,0,0,0.07)', padding: '64px 24px 32px' }}>
-      <div style={{ maxWidth: '1200px', margin: '0 auto' }}>
+      <div style={{ maxWidth: '1360px', margin: '0 auto' }}>
         <div style={{ display: 'grid', gridTemplateColumns: '2fr 1fr 1fr 1fr', gap: '48px', marginBottom: '56px' }} className="footer-grid">
           {/* Brand */}
           <div>
