@@ -3,7 +3,7 @@ import { useLocation } from 'react-router-dom'
 import { trackPageView } from '../lib/medicao'
 
 const ORIGIN = 'https://ergonoseg.com.br'
-const HOME_TITLE = 'Ergonoseg — Segurança do Trabalho, Ergonomia e Prevenção de Incêndio'
+const HOME_TITLE = 'Ergonomia e Segurança do Trabalho em Ribeirão Preto | Ergonoseg'
 
 // O título das demais rotas é definido na própria página; aqui ficam canonical, og:url e description.
 const DESCRIPTIONS: Record<string, string> = {

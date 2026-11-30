@@ -52,6 +52,7 @@ export function initMedicao() {
     const h = a.getAttribute('href') || ''
     const loc = a.closest('section')?.id || 'pagina'
     if (/wa\.me|whatsapp:/.test(h)) track('whatsapp_click', { link_location: loc })
+    else if (h.startsWith('tel:')) track('phone_click', { link_location: loc })
     else if (h.startsWith('mailto:')) track('email_click', { link_location: loc })
     else if (/instagram\.com|linkedin\.com|facebook\.com/.test(h)) track('social_click', { link_url: h })
   }, true)

@@ -164,7 +164,7 @@ export default function PericiaAssistenciaErgonomia() {
               <Calendar size={22} color="#1a5c38" style={{ flexShrink: 0, marginTop: '2px' }} />
               <div>
                 <div style={{ color: '#111827', fontWeight: 700 }}>Data e horário</div>
-                <div style={{ color: '#374151', fontSize: '0.95rem' }}>17/10/2026 · 08h às 17h</div>
+                <div style={{ color: '#374151', fontSize: '0.95rem' }}>Próxima turma a definir</div>
               </div>
             </div>
             <div style={{ display: 'flex', alignItems: 'flex-start', gap: '12px' }}>
@@ -192,7 +192,7 @@ export default function PericiaAssistenciaErgonomia() {
               lineHeight: 1.2,
               marginBottom: '20px',
             }}>
-              Quer saber mais sobre este curso?
+              Quer participar da próxima turma?
             </h2>
             <p style={{
               fontSize: '1.05rem',
@@ -200,7 +200,7 @@ export default function PericiaAssistenciaErgonomia() {
               color: 'rgba(255,255,255,0.85)',
               marginBottom: '40px',
             }}>
-              Fale com a nossa equipe pelo WhatsApp e tire todas as suas dúvidas sobre o curso.
+              Fale com a nossa equipe pelo WhatsApp para saber a data da próxima turma e tirar suas dúvidas.
             </p>
             <a
               href={WHATSAPP_URL}
