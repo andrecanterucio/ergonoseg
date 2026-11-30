@@ -25,12 +25,6 @@ const services = [
     color: '#7c3aed',
   },
   {
-    icon: Zap,
-    title: 'PPRA',
-    desc: 'Programas preventivos para mapeamento e controle de riscos ambientais e de saúde, mantendo sua empresa em dia com a legislação.',
-    color: '#0891b2',
-  },
-  {
     icon: Flame,
     title: 'PPCI — Prevenção e Combate a Incêndio',
     desc: 'Projetos completos de prevenção de incêndio, incluindo SPDA, saídas de emergência e sistemas de alarme conforme o Corpo de Bombeiros.',
@@ -194,7 +188,7 @@ export default function Services() {
                 }}>
                   {service.title}
                 </h3>
-                <p style={{ fontSize: '0.88rem', color: '#9ca3af', lineHeight: 1.65 }}>
+                <p style={{ fontSize: '0.88rem', color: '#4b5563', lineHeight: 1.65 }}>
                   {service.desc}
                 </p>
               </div>

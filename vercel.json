@@ -4,12 +4,11 @@
       "source": "/clientes.php",
       "destination": "/",
       "permanent": true
-    }
-  ],
-  "rewrites": [
+    },
     {
-      "source": "/(.*)",
-      "destination": "/index.html"
+      "source": "/contato.php",
+      "destination": "/#contato",
+      "permanent": true
     }
   ]
 }
