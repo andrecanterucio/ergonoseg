@@ -45,7 +45,7 @@ export default function PericiaJudicial() {
           padding: '80px 24px 64px',
           color: 'white',
         }}>
-          <div style={{ maxWidth: '800px', margin: '0 auto', textAlign: 'center' }}>
+          <div style={{ maxWidth: '900px', margin: '0 auto', textAlign: 'center' }}>
             <Link
               to="/"
               style={{
@@ -83,7 +83,7 @@ export default function PericiaJudicial() {
 
         {/* Sobre o Curso */}
         <section style={{ padding: '64px 24px', background: '#ffffff' }}>
-          <div style={{ maxWidth: '800px', margin: '0 auto' }}>
+          <div style={{ maxWidth: '900px', margin: '0 auto' }}>
             <h2 style={{
               fontFamily: 'Outfit, sans-serif',
               fontSize: '1.8rem',
@@ -101,7 +101,7 @@ export default function PericiaJudicial() {
 
         {/* Você sairá preparado para */}
         <section style={{ padding: '64px 24px', background: '#f2f7f4' }}>
-          <div style={{ maxWidth: '900px', margin: '0 auto' }}>
+          <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
             <h2 style={{
               fontFamily: 'Outfit, sans-serif',
               fontSize: '1.8rem',
@@ -154,7 +154,7 @@ export default function PericiaJudicial() {
 
         {/* O que você vai aprender */}
         <section style={{ padding: '64px 24px', background: '#ffffff' }}>
-          <div style={{ maxWidth: '800px', margin: '0 auto' }}>
+          <div style={{ maxWidth: '900px', margin: '0 auto' }}>
             <h2 style={{
               fontFamily: 'Outfit, sans-serif',
               fontSize: '1.8rem',

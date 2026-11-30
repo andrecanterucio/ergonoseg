@@ -103,7 +103,7 @@ export default function Statistics() {
         pointerEvents: 'none',
       }} />
 
-      <div style={{ maxWidth: '1200px', margin: '0 auto', position: 'relative', zIndex: 1 }}>
+      <div style={{ maxWidth: '1360px', margin: '0 auto', position: 'relative', zIndex: 1 }}>
         {/* Header */}
         <div style={{ textAlign: 'center', marginBottom: '64px' }} className="reveal">
           <div className="section-label section-label-white" style={{ justifyContent: 'center' }}>Nossos Resultados</div>

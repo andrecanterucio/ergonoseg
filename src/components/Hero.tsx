@@ -81,7 +81,7 @@ export default function Hero() {
       <div style={{
         position: 'relative',
         zIndex: 1,
-        maxWidth: '860px',
+        maxWidth: '1040px',
         margin: '0 auto',
         padding: '140px 24px 100px',
         width: '100%',
